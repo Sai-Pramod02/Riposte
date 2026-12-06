@@ -1,0 +1,37 @@
+{
+ "name": "icici_card_protection",
+ "lines": [
+  {
+   "text": "Hello sir, I am calling from ICICI Bank credit card department.",
+   "start": 0.0,
+   "end": 5.291
+  },
+  {
+   "text": "We are offering card protection feature on your card, the charges are rupees 4,999.",
+   "start": 6.791,
+   "end": 14.322
+  },
+  {
+   "text": "Please open your iMobile app and go to cards, manage card, protect your card.",
+   "start": 15.822,
+   "end": 22.233
+  },
+  {
+   "text": "Okay sir no problem, please open this website icici cards dot services on your phone.",
+   "start": 23.733,
+   "end": 31.983
+  },
+  {
+   "text": "There you will see card protection, under that click on the button deactivate your card.",
+   "start": 33.483,
+   "end": 39.774
+  },
+  {
+   "text": "You will get a link for iMobile Lite app, it is available only through the link, not on play store, only for Android.",
+   "start": 41.274,
+   "end": 48.914
+  }
+ ],
+ "expect": "critical",
+ "max": null
+}

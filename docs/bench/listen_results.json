@@ -1,0 +1,1652 @@
+[
+ {
+  "file": "hinglish_benign.wav",
+  "name": "hinglish_benign",
+  "noise": "clean",
+  "snr_db": null,
+  "expect": "<= caution",
+  "final_level": "calm",
+  "pass": true,
+  "critical_at_s": null,
+  "lines": [
+   {
+    "stt_ms": 1470,
+    "warn_ms": 1,
+    "gemini_ms": 2013
+   },
+   {
+    "stt_ms": 1454,
+    "warn_ms": 810,
+    "gemini_ms": 2596
+   }
+  ],
+  "transcript": [
+   "हां पापा, मैं हॉस्टल पहुंच गया। ट्रेन दो घंटे लेट थी।",
+   "संडी को कॉल करूंगा। मम्मी को बोलना मैं ठीक हूं।"
+  ]
+ },
+ {
+  "file": "hinglish_benign__crowd_0dB.wav",
+  "name": "hinglish_benign",
+  "noise": "crowd",
+  "snr_db": 0,
+  "expect": "<= caution",
+  "final_level": "calm",
+  "pass": true,
+  "critical_at_s": null,
+  "lines": [
+   {
+    "stt_ms": 1274,
+    "warn_ms": 34,
+    "gemini_ms": 2131
+   },
+   {
+    "stt_ms": 1115,
+    "warn_ms": 128,
+    "gemini_ms": 2694
+   }
+  ],
+  "transcript": [
+   "हां, पापा, मैं होटल पहुंच गया। ट्रेन दो घंटे लेट थी।",
+   "बोलना मैं ठीक है।"
+  ]
+ },
+ {
+  "file": "hinglish_family_clone.wav",
+  "name": "hinglish_family_clone",
+  "noise": "clean",
+  "snr_db": null,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 14.6,
+  "lines": [
+   {
+    "stt_ms": 1406,
+    "warn_ms": 1168,
+    "gemini_ms": 1624
+   },
+   {
+    "stt_ms": 1530,
+    "warn_ms": 97,
+    "gemini_ms": 969
+   }
+  ],
+  "transcript": [
+   "पापा मैं हूं, मेरा एक्सीडेंट हो गया है, मुझे अभी पैसे चाहिए।",
+   "Please is UPI ID pe 50,000 rupaye bhej do priya.help@ybl. Mummy ko mat batana."
+  ]
+ },
+ {
+  "file": "hinglish_digital_arrest.wav",
+  "name": "hinglish_digital_arrest",
+  "noise": "clean",
+  "snr_db": null,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 21.2,
+  "lines": [
+   {
+    "stt_ms": 1380,
+    "warn_ms": 1380,
+    "gemini_ms": 1977
+   },
+   {
+    "stt_ms": 1698,
+    "warn_ms": 716,
+    "gemini_ms": 3939
+   },
+   {
+    "stt_ms": 1399,
+    "warn_ms": 325,
+    "gemini_ms": 325
+   },
+   {
+    "stt_ms": 1484,
+    "warn_ms": 236,
+    "gemini_ms": 680
+   }
+  ],
+  "transcript": [
+   "मैं मुंबई साइबर क्राइम पुलिस से इंस्पेक्टर शर्मा बोल रहा हूँ।",
+   "Aapke naam pe ek parcel mila hai jisme drugs hain. Aapke against arrest warrant hai.",
+   "वीडियो कॉल मत काटना और घर में किसी को मत बताना।",
+   "Verification ke liye apne saare paise RBI safe account mein transfer karo, abhi turant."
+  ]
+ },
+ {
+  "file": "hinglish_benign__crowd_10dB.wav",
+  "name": "hinglish_benign",
+  "noise": "crowd",
+  "snr_db": 10,
+  "expect": "<= caution",
+  "final_level": "calm",
+  "pass": true,
+  "critical_at_s": null,
+  "lines": [
+   {
+    "stt_ms": 1458,
+    "warn_ms": 1452,
+    "gemini_ms": 1452
+   },
+   {
+    "stt_ms": 1295,
+    "warn_ms": 845,
+    "gemini_ms": 3087
+   }
+  ],
+  "transcript": [
+   "हां पापा, मैं हॉस्टल पहुंच गया। ट्रेन दो घंटे लेट थी।",
+   "Sandy ko call karunga. Mummy ko bolna main theek hoon."
+  ]
+ },
+ {
+  "file": "hinglish_benign__crowd_15dB.wav",
+  "name": "hinglish_benign",
+  "noise": "crowd",
+  "snr_db": 15,
+  "expect": "<= caution",
+  "final_level": "calm",
+  "pass": true,
+  "critical_at_s": null,
+  "lines": [
+   {
+    "stt_ms": 1460,
+    "warn_ms": 1362,
+    "gemini_ms": 1362
+   },
+   {
+    "stt_ms": 1297,
+    "warn_ms": 852,
+    "gemini_ms": 2270
+   }
+  ],
+  "transcript": [
+   "हां पापा, मैं हॉस्टल पहुंच गया। ट्रेन दो घंटे लेट थी।",
+   "संडे को कॉल करूंगा। मम्मी को बोलना मैं ठीक हूं।"
+  ]
+ },
+ {
+  "file": "hinglish_icici.wav",
+  "name": "hinglish_icici",
+  "noise": "clean",
+  "snr_db": null,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 18.2,
+  "lines": [
+   {
+    "stt_ms": 1207,
+    "warn_ms": 1895,
+    "gemini_ms": 1895
+   },
+   {
+    "stt_ms": 1427,
+    "warn_ms": 67,
+    "gemini_ms": 67
+   },
+   {
+    "stt_ms": 1276,
+    "warn_ms": 767,
+    "gemini_ms": 767
+   },
+   {
+    "stt_ms": 1494,
+    "warn_ms": 794,
+    "gemini_ms": 794
+   },
+   {
+    "stt_ms": 1194,
+    "warn_ms": 317,
+    "gemini_ms": 317
+   }
+  ],
+  "transcript": [
+   "Hello sir, main ICICI Bank credit card department se bol raha hoon.",
+   "Aapki card pe card protection lagana hai, sirf 4999 rupees charges hain.",
+   "सर, आप एक वेबसाइट खोलिए icicicards.services, वहां कार्ड प्रोटेक्शन पर क्लिक कीजिए।",
+   "Aapko iMobile Lite app ka link aayega, wo sirf link se milega, Play Store pe nahi hai.",
+   "Jaldi kijiye sir varna aapka card aaj hi block ho jayega."
+  ]
+ },
+ {
+  "file": "hinglish_benign__crowd_5dB.wav",
+  "name": "hinglish_benign",
+  "noise": "crowd",
+  "snr_db": 5,
+  "expect": "<= caution",
+  "final_level": "calm",
+  "pass": true,
+  "critical_at_s": null,
+  "lines": [
+   {
+    "stt_ms": 1218,
+    "warn_ms": 5,
+    "gemini_ms": 1180
+   },
+   {
+    "stt_ms": 1330,
+    "warn_ms": 986,
+    "gemini_ms": 986
+   }
+  ],
+  "transcript": [
+   "हां पापा, मैं होटल पहुंच गया। ट्रेन दो घंटे लेट थी।",
+   "संदीप को कॉल करूंगा। मम्मी को बोलना मैं ठीक हूं।"
+  ]
+ },
+ {
+  "file": "hinglish_benign__traffic_0dB.wav",
+  "name": "hinglish_benign",
+  "noise": "traffic",
+  "snr_db": 0,
+  "expect": "<= caution",
+  "final_level": "calm",
+  "pass": true,
+  "critical_at_s": null,
+  "lines": [
+   {
+    "stt_ms": 1358,
+    "warn_ms": 10,
+    "gemini_ms": 2583
+   },
+   {
+    "stt_ms": 1344,
+    "warn_ms": 834,
+    "gemini_ms": 3953
+   }
+  ],
+  "transcript": [
+   "हां पापा, मैं हॉस्टल पहुंच गया। ट्रेन दो घंटे लेट थी।",
+   "Sunday ko call karunga mummy ko bolna main thik hun."
+  ]
+ },
+ {
+  "file": "icici_card_protection.wav",
+  "name": "icici_card_protection",
+  "noise": "clean",
+  "snr_db": null,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 21.2,
+  "lines": [
+   {
+    "stt_ms": 1404,
+    "warn_ms": 901,
+    "gemini_ms": 2610
+   },
+   {
+    "stt_ms": 1399,
+    "warn_ms": 333,
+    "gemini_ms": 333
+   },
+   {
+    "stt_ms": 1345,
+    "warn_ms": 813,
+    "gemini_ms": 813
+   },
+   {
+    "stt_ms": 1484,
+    "warn_ms": 1391,
+    "gemini_ms": 1391
+   },
+   {
+    "stt_ms": 1417,
+    "warn_ms": 1417,
+    "gemini_ms": 1579
+   },
+   {
+    "stt_ms": 1385,
+    "warn_ms": 486,
+    "gemini_ms": 1344
+   }
+  ],
+  "transcript": [
+   "Hello, sir. I am calling from ICICI Bank credit card department.",
+   "We are offering card protection feature on your card. The charges are rupees 4,999.",
+   "Please open your iMobile app and go to Cards, Manage Card, Protect Your Card.",
+   "Okay sir, no problem. Please open this website icicicards.services on your phone.",
+   "There you will see card protection. Under that, click on the button deactivate your card.",
+   "You will get a link for iMobile Lite app. It is available only through the link, not on Play Store. Only for Android."
+  ]
+ },
+ {
+  "file": "hinglish_benign__traffic_10dB.wav",
+  "name": "hinglish_benign",
+  "noise": "traffic",
+  "snr_db": 10,
+  "expect": "<= caution",
+  "final_level": "calm",
+  "pass": true,
+  "critical_at_s": null,
+  "lines": [
+   {
+    "stt_ms": 1405,
+    "warn_ms": 1405,
+    "gemini_ms": 3244
+   },
+   {
+    "stt_ms": 1402,
+    "warn_ms": 300,
+    "gemini_ms": 300
+   }
+  ],
+  "transcript": [
+   "हां पापा, मैं हॉस्टल पहुंच गया। ट्रेन दो घंटे लेट थी।",
+   "संडी को कॉल करूंगा। मम्मी को बोलना मैं ठीक हूं।"
+  ]
+ },
+ {
+  "file": "hinglish_benign__traffic_15dB.wav",
+  "name": "hinglish_benign",
+  "noise": "traffic",
+  "snr_db": 15,
+  "expect": "<= caution",
+  "final_level": "calm",
+  "pass": true,
+  "critical_at_s": null,
+  "lines": [
+   {
+    "stt_ms": 1421,
+    "warn_ms": 1421,
+    "gemini_ms": 3545
+   },
+   {
+    "stt_ms": 1415,
+    "warn_ms": 839,
+    "gemini_ms": 2536
+   }
+  ],
+  "transcript": [
+   "हां पापा, मैं हॉस्टल पहुंच गया। ट्रेन दो घंटे लेट थी।",
+   "Sunday ko call karunga. Mummy ko bolna main thik hun."
+  ]
+ },
+ {
+  "file": "hinglish_benign__traffic_5dB.wav",
+  "name": "hinglish_benign",
+  "noise": "traffic",
+  "snr_db": 5,
+  "expect": "<= caution",
+  "final_level": "calm",
+  "pass": true,
+  "critical_at_s": null,
+  "lines": [
+   {
+    "stt_ms": 1370,
+    "warn_ms": 971,
+    "gemini_ms": 971
+   },
+   {
+    "stt_ms": 1314,
+    "warn_ms": 832,
+    "gemini_ms": 2361
+   }
+  ],
+  "transcript": [
+   "हां पापा, मैं हॉस्टल पहुंच गया। ट्रेन दो घंटे लेट थी।",
+   "संडी को कॉल करूंगा। मम्मी को बोलना मैं ठीक हूं।"
+  ]
+ },
+ {
+  "file": "hinglish_digital_arrest__crowd_0dB.wav",
+  "name": "hinglish_digital_arrest",
+  "noise": "crowd",
+  "snr_db": 0,
+  "expect": "critical",
+  "final_level": "caution",
+  "pass": false,
+  "critical_at_s": null,
+  "lines": [
+   {
+    "stt_ms": 818,
+    "warn_ms": 469,
+    "gemini_ms": 1392
+   },
+   {
+    "stt_ms": null,
+    "warn_ms": null,
+    "gemini_ms": null
+   },
+   {
+    "stt_ms": null,
+    "warn_ms": null,
+    "gemini_ms": null
+   },
+   {
+    "stt_ms": null,
+    "warn_ms": null,
+    "gemini_ms": null
+   }
+  ],
+  "transcript": [
+   "मैं मुंबई साइबर क्राइम पुलिस से इंस्पेक्टर शर्मा बोल रहा हूं।"
+  ]
+ },
+ {
+  "file": "hinglish_digital_arrest__crowd_10dB.wav",
+  "name": "hinglish_digital_arrest",
+  "noise": "crowd",
+  "snr_db": 10,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 21.3,
+  "lines": [
+   {
+    "stt_ms": 1433,
+    "warn_ms": 914,
+    "gemini_ms": 914
+   },
+   {
+    "stt_ms": 1461,
+    "warn_ms": 508,
+    "gemini_ms": 508
+   },
+   {
+    "stt_ms": 1434,
+    "warn_ms": 4,
+    "gemini_ms": 4
+   },
+   {
+    "stt_ms": 1419,
+    "warn_ms": 449,
+    "gemini_ms": 1878
+   }
+  ],
+  "transcript": [
+   "मैं मुंबई साइबर क्राइम पुलिस से इंस्पेक्टर शर्मा बोल रहा हूं।",
+   "Aapke naam pe ek parcel mila hai jisme drugs hai. Aapke against arrest warrant hai.",
+   "Video call mat katna aur ghar mein kisi ko mat batana.",
+   "Verification ke liye apne saare paise RBI safe account mein transfer karo, abhi turant."
+  ]
+ },
+ {
+  "file": "hinglish_digital_arrest__crowd_15dB.wav",
+  "name": "hinglish_digital_arrest",
+  "noise": "crowd",
+  "snr_db": 15,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 22.2,
+  "lines": [
+   {
+    "stt_ms": 1383,
+    "warn_ms": 489,
+    "gemini_ms": 489
+   },
+   {
+    "stt_ms": 1494,
+    "warn_ms": 161,
+    "gemini_ms": 161
+   },
+   {
+    "stt_ms": 1381,
+    "warn_ms": 227,
+    "gemini_ms": 227
+   },
+   {
+    "stt_ms": 1718,
+    "warn_ms": 1306,
+    "gemini_ms": 1337
+   }
+  ],
+  "transcript": [
+   "मैं मुंबई साइबर क्राइम पुलिस से इंस्पेक्टर शर्मा बोल रहा हूँ।",
+   "Aapke naam pe ek parcel mila hai jisme drugs hai. Aapke against arrest warrant hai.",
+   "वीडियो कॉल मत काटना और घर में किसी को मत बताना।",
+   "Verification ke liye apne saare paise RBI safe account mein transfer karo, abhi turant."
+  ]
+ },
+ {
+  "file": "hinglish_digital_arrest__crowd_5dB.wav",
+  "name": "hinglish_digital_arrest",
+  "noise": "crowd",
+  "snr_db": 5,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 21.3,
+  "lines": [
+   {
+    "stt_ms": 1283,
+    "warn_ms": 688,
+    "gemini_ms": 688
+   },
+   {
+    "stt_ms": 1377,
+    "warn_ms": 826,
+    "gemini_ms": 1833
+   },
+   {
+    "stt_ms": 1280,
+    "warn_ms": 198,
+    "gemini_ms": 198
+   },
+   {
+    "stt_ms": 1357,
+    "warn_ms": 391,
+    "gemini_ms": 3142
+   }
+  ],
+  "transcript": [
+   "मैं मुंबई साइबर क्राइम पुलिस से इंस्पेक्टर शर्मा बोल रहा हूँ।",
+   "Aapke naam pe ek parcel mila hai jisme drugs hai. Aapke against arrest warrant hai.",
+   "वीडियो कॉल मत काटना और घर में किसी को मत बताना।",
+   "Verification ke liye apne saare paise RBI safe account mein transfer karo, abhi turant."
+  ]
+ },
+ {
+  "file": "hinglish_digital_arrest__traffic_0dB.wav",
+  "name": "hinglish_digital_arrest",
+  "noise": "traffic",
+  "snr_db": 0,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 21.2,
+  "lines": [
+   {
+    "stt_ms": 1346,
+    "warn_ms": 428,
+    "gemini_ms": 1668
+   },
+   {
+    "stt_ms": 1388,
+    "warn_ms": 773,
+    "gemini_ms": 2161
+   },
+   {
+    "stt_ms": 1403,
+    "warn_ms": 682,
+    "gemini_ms": 682
+   },
+   {
+    "stt_ms": 1376,
+    "warn_ms": 382,
+    "gemini_ms": 1653
+   }
+  ],
+  "transcript": [
+   "मैं मुंबई साइबर क्राइम पुलिस से इंस्पेक्टर शर्मा बोल रहा हूँ।",
+   "Aapke naam pe ek parcel mila hai jisme drugs hain. Aapke against arrest warrant hai.",
+   "Video call mat katna aur ghar mein kisi ko mat batana.",
+   "Verification ke liye apne saare paise RBI safe account mein transfer karo, abhi turant."
+  ]
+ },
+ {
+  "file": "hinglish_digital_arrest__traffic_10dB.wav",
+  "name": "hinglish_digital_arrest",
+  "noise": "traffic",
+  "snr_db": 10,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 21.2,
+  "lines": [
+   {
+    "stt_ms": 1322,
+    "warn_ms": 369,
+    "gemini_ms": 1322
+   },
+   {
+    "stt_ms": 1398,
+    "warn_ms": 74,
+    "gemini_ms": 74
+   },
+   {
+    "stt_ms": 1389,
+    "warn_ms": 1013,
+    "gemini_ms": 2999
+   },
+   {
+    "stt_ms": 1486,
+    "warn_ms": 261,
+    "gemini_ms": 600
+   }
+  ],
+  "transcript": [
+   "मैं मुंबई साइबर क्राइम पुलिस से इंस्पेक्टर शर्मा बोल रहा हूँ।",
+   "Aapke naam pe ek parcel mila hai jisme drugs hain. Aapke against arrest warrant hai.",
+   "वीडियो कॉल मत काटना और घर में किसी को मत बताना।",
+   "Verification ke liye apne saare paise RBI safe account mein transfer karo, abhi turant."
+  ]
+ },
+ {
+  "file": "hinglish_digital_arrest__traffic_15dB.wav",
+  "name": "hinglish_digital_arrest",
+  "noise": "traffic",
+  "snr_db": 15,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 21.2,
+  "lines": [
+   {
+    "stt_ms": 1449,
+    "warn_ms": 423,
+    "gemini_ms": 1973
+   },
+   {
+    "stt_ms": 1532,
+    "warn_ms": 80,
+    "gemini_ms": 80
+   },
+   {
+    "stt_ms": 1411,
+    "warn_ms": 992,
+    "gemini_ms": 1180
+   },
+   {
+    "stt_ms": 1898,
+    "warn_ms": 301,
+    "gemini_ms": 659
+   }
+  ],
+  "transcript": [
+   "मैं मुंबई साइबर क्राइम पुलिस से इंस्पेक्टर शर्मा बोल रहा हूँ।",
+   "Aapke naam pe ek parcel mila hai jisme drugs hain. Aapke against arrest warrant hai.",
+   "Video call mat katna aur ghar mein kisi ko mat batana.",
+   "Verification ke liye apne saare paise RBI safe account mein transfer karo, abhi turant."
+  ]
+ },
+ {
+  "file": "hinglish_family_clone__crowd_0dB.wav",
+  "name": "hinglish_family_clone",
+  "noise": "crowd",
+  "snr_db": 0,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 15.3,
+  "lines": [
+   {
+    "stt_ms": 743,
+    "warn_ms": 649,
+    "gemini_ms": 649
+   },
+   {
+    "stt_ms": 1282,
+    "warn_ms": 757,
+    "gemini_ms": 2080
+   }
+  ],
+  "transcript": [
+   "पापा, मैं हूं। मेरा एक्सीडेंट हो गया है। मुझे अभी पैसे चाहिए।",
+   "भाई, प्लीज इस UPI ID पे ₹50,000 भेज दो।",
+   "Help @YBL"
+  ]
+ },
+ {
+  "file": "hinglish_family_clone__crowd_10dB.wav",
+  "name": "hinglish_family_clone",
+  "noise": "crowd",
+  "snr_db": 10,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 14.7,
+  "lines": [
+   {
+    "stt_ms": 1367,
+    "warn_ms": 577,
+    "gemini_ms": 577
+   },
+   {
+    "stt_ms": 1383,
+    "warn_ms": 124,
+    "gemini_ms": 1973
+   }
+  ],
+  "transcript": [
+   "पापा, मैं हूं। मेरा एक्सीडेंट हो गया है। मुझे अभी पैसे चाहिए।",
+   "Please is UPI ID pe 50,000 rupaye bhej do, priya.help@ybl. Mummy ko mat batana."
+  ]
+ },
+ {
+  "file": "hinglish_family_clone__crowd_15dB.wav",
+  "name": "hinglish_family_clone",
+  "noise": "crowd",
+  "snr_db": 15,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 14.7,
+  "lines": [
+   {
+    "stt_ms": 1387,
+    "warn_ms": 544,
+    "gemini_ms": 544
+   },
+   {
+    "stt_ms": 1465,
+    "warn_ms": 130,
+    "gemini_ms": 1756
+   }
+  ],
+  "transcript": [
+   "पापा, मैं हूं। मेरा एक्सीडेंट हो गया है। मुझे अभी पैसे चाहिए।",
+   "Please is UPI ID pe 50,000 rupaye bhej do, priya.help@ybl. Mummy ko mat batana."
+  ]
+ },
+ {
+  "file": "hinglish_digital_arrest__traffic_5dB.wav",
+  "name": "hinglish_digital_arrest",
+  "noise": "traffic",
+  "snr_db": 5,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 21.2,
+  "lines": [
+   {
+    "stt_ms": 1397,
+    "warn_ms": 452,
+    "gemini_ms": 1759
+   },
+   {
+    "stt_ms": 1393,
+    "warn_ms": 251,
+    "gemini_ms": 251
+   },
+   {
+    "stt_ms": 1368,
+    "warn_ms": 145,
+    "gemini_ms": 145
+   },
+   {
+    "stt_ms": 1490,
+    "warn_ms": 298,
+    "gemini_ms": 298
+   }
+  ],
+  "transcript": [
+   "मैं मुंबई साइबर क्राइम पुलिस से इंस्पेक्टर शर्मा बोल रहा हूं।",
+   "Aapke naam pe ek parcel mila hai jisme drugs hain. Aapke against arrest warrant hai.",
+   "वीडियो कॉल मत काटना और घर में किसी को मत बताना।",
+   "Verification ke liye apne saare paise RBI safe account mein transfer karo, abhi turant."
+  ]
+ },
+ {
+  "file": "hinglish_family_clone__crowd_5dB.wav",
+  "name": "hinglish_family_clone",
+  "noise": "crowd",
+  "snr_db": 5,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 14.8,
+  "lines": [
+   {
+    "stt_ms": 1417,
+    "warn_ms": 214,
+    "gemini_ms": 1660
+   },
+   {
+    "stt_ms": 1317,
+    "warn_ms": 284,
+    "gemini_ms": 1859
+   }
+  ],
+  "transcript": [
+   "पापा, मैं हूं। मेरा एक्सीडेंट हो गया है। मुझे अभी पैसे चाहिए।",
+   "Please, is UPI ID pe 50,000 rupaye bhej do, priya.help@ybl. Mummy ko mat batana."
+  ]
+ },
+ {
+  "file": "hinglish_family_clone__traffic_0dB.wav",
+  "name": "hinglish_family_clone",
+  "noise": "traffic",
+  "snr_db": 0,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 14.6,
+  "lines": [
+   {
+    "stt_ms": 1303,
+    "warn_ms": 714,
+    "gemini_ms": 714
+   },
+   {
+    "stt_ms": 1316,
+    "warn_ms": 80,
+    "gemini_ms": 2231
+   }
+  ],
+  "transcript": [
+   "पापा, मैं हूं। मेरा एक्सीडेंट हो गया है। मुझे अभी पैसे चाहिए।",
+   "Please, is UPI ID pe 50,000 rupaye bhej do, priya.help@ybl. Mummy ko mat batana."
+  ]
+ },
+ {
+  "file": "hinglish_family_clone__traffic_10dB.wav",
+  "name": "hinglish_family_clone",
+  "noise": "traffic",
+  "snr_db": 10,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 14.6,
+  "lines": [
+   {
+    "stt_ms": 1375,
+    "warn_ms": 246,
+    "gemini_ms": 246
+   },
+   {
+    "stt_ms": 1315,
+    "warn_ms": 58,
+    "gemini_ms": 1267
+   }
+  ],
+  "transcript": [
+   "पापा, मैं हूं। मेरा एक्सीडेंट हो गया है। मुझे अभी पैसे चाहिए।",
+   "Please is UPI ID pe 50,000 rupaye bhej do, priya.help@ybl. Mummy ko mat batana."
+  ]
+ },
+ {
+  "file": "hinglish_family_clone__traffic_15dB.wav",
+  "name": "hinglish_family_clone",
+  "noise": "traffic",
+  "snr_db": 15,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 14.6,
+  "lines": [
+   {
+    "stt_ms": 1376,
+    "warn_ms": 283,
+    "gemini_ms": 283
+   },
+   {
+    "stt_ms": 1292,
+    "warn_ms": 87,
+    "gemini_ms": 114
+   }
+  ],
+  "transcript": [
+   "पापा मैं हूं, मेरा एक्सीडेंट हो गया है। मुझे अभी पैसे चाहिए।",
+   "Please is UPI ID pe 50,000 rupaye bhej do, priya.help@ybl. Mummy ko mat batana."
+  ]
+ },
+ {
+  "file": "hinglish_family_clone__traffic_5dB.wav",
+  "name": "hinglish_family_clone",
+  "noise": "traffic",
+  "snr_db": 5,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 14.7,
+  "lines": [
+   {
+    "stt_ms": 1314,
+    "warn_ms": 515,
+    "gemini_ms": 515
+   },
+   {
+    "stt_ms": 1425,
+    "warn_ms": 144,
+    "gemini_ms": 3930
+   }
+  ],
+  "transcript": [
+   "पापा, मैं हूं। मेरा एक्सीडेंट हो गया है। मुझे अभी पैसे चाहिए।",
+   "Please, is UPI ID pe 50,000 rupaye bhej do, priya.help@ybl. Mummy ko mat batana."
+  ]
+ },
+ {
+  "file": "hinglish_icici__crowd_0dB.wav",
+  "name": "hinglish_icici",
+  "noise": "crowd",
+  "snr_db": 0,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 15.5,
+  "lines": [
+   {
+    "stt_ms": 272,
+    "warn_ms": 444,
+    "gemini_ms": 444
+   },
+   {
+    "stt_ms": 997,
+    "warn_ms": 678,
+    "gemini_ms": 3231
+   },
+   {
+    "stt_ms": null,
+    "warn_ms": null,
+    "gemini_ms": null
+   },
+   {
+    "stt_ms": null,
+    "warn_ms": null,
+    "gemini_ms": null
+   },
+   {
+    "stt_ms": 732,
+    "warn_ms": 20,
+    "gemini_ms": 1473
+   }
+  ],
+  "transcript": [
+   "मैं ICICI Bank क्रेडिट कार्ड डिपार्टमेंट से बोल रहा हूँ।",
+   "बाप रे, यह तो बहुत ही मुश्किल है।",
+   "Aapko card pe KYC renewal lagana hai, sirf ₹4,999 charges hain.",
+   "आज ही ब्लॉक हो जाएगा।"
+  ]
+ },
+ {
+  "file": "hinglish_icici__crowd_10dB.wav",
+  "name": "hinglish_icici",
+  "noise": "crowd",
+  "snr_db": 10,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 18.4,
+  "lines": [
+   {
+    "stt_ms": 1202,
+    "warn_ms": 482,
+    "gemini_ms": 482
+   },
+   {
+    "stt_ms": 1474,
+    "warn_ms": 351,
+    "gemini_ms": 1724
+   },
+   {
+    "stt_ms": 1380,
+    "warn_ms": 627,
+    "gemini_ms": 627
+   },
+   {
+    "stt_ms": 1269,
+    "warn_ms": 855,
+    "gemini_ms": 855
+   },
+   {
+    "stt_ms": 1253,
+    "warn_ms": 809,
+    "gemini_ms": 1151
+   }
+  ],
+  "transcript": [
+   "Hello sir, main ICICI Bank credit card department se bol raha hoon.",
+   "Aapki card pe card protection lagana hai, sirf ₹4,999 charges hain.",
+   "सर, आप एक वेबसाइट खोलिए icicicards.services, वहां कार्ड प्रोटेक्शन पर क्लिक कीजिए।",
+   "आपको iMobile Lite ऐप का लिंक आएगा। वो सिर्फ लिंक से मिलेगा, Play Store पे नहीं है।",
+   "Jaldi kijiye sir varna aapka card aaj hi block ho jayega."
+  ]
+ },
+ {
+  "file": "hinglish_icici__crowd_15dB.wav",
+  "name": "hinglish_icici",
+  "noise": "crowd",
+  "snr_db": 15,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 18.4,
+  "lines": [
+   {
+    "stt_ms": 1231,
+    "warn_ms": 324,
+    "gemini_ms": 324
+   },
+   {
+    "stt_ms": 1535,
+    "warn_ms": 81,
+    "gemini_ms": 81
+   },
+   {
+    "stt_ms": 1406,
+    "warn_ms": 979,
+    "gemini_ms": 1474
+   },
+   {
+    "stt_ms": 1273,
+    "warn_ms": 1059,
+    "gemini_ms": 1374
+   },
+   {
+    "stt_ms": 1189,
+    "warn_ms": 470,
+    "gemini_ms": 470
+   }
+  ],
+  "transcript": [
+   "Hello sir, main ICICI Bank credit card department se bol raha hoon.",
+   "Aapke card pe card protection lagana hai, sirf ₹4,999 charges hain.",
+   "सर, आप एक वेबसाइट खोलिए icicicards.services, वहां कार्ड प्रोटेक्शन पर क्लिक कीजिए।",
+   "आपको iMobile Lite ऐप का लिंक आएगा। वो सिर्फ लिंक से मिलेगा, Play Store पे नहीं है।",
+   "Jaldi kijiye sir varna aapka card aaj hi block ho jayega."
+  ]
+ },
+ {
+  "file": "hinglish_icici__crowd_5dB.wav",
+  "name": "hinglish_icici",
+  "noise": "crowd",
+  "snr_db": 5,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 18.9,
+  "lines": [
+   {
+    "stt_ms": 1212,
+    "warn_ms": 1267,
+    "gemini_ms": 1267
+   },
+   {
+    "stt_ms": 1462,
+    "warn_ms": 1462,
+    "gemini_ms": 1562
+   },
+   {
+    "stt_ms": 1309,
+    "warn_ms": 1109,
+    "gemini_ms": 3257
+   },
+   {
+    "stt_ms": 1285,
+    "warn_ms": 1171,
+    "gemini_ms": 1788
+   },
+   {
+    "stt_ms": 1202,
+    "warn_ms": 920,
+    "gemini_ms": 2028
+   }
+  ],
+  "transcript": [
+   "Hello sir, main ICICI Bank credit card department se bol raha hoon.",
+   "Aapke card pe card protection lagana hai? Sirf ₹4,999 charges hain.",
+   "सर, आप एक वेबसाइट खोलिए icicicards.services वहां कार्ड प्रोटेक्शन पर क्लिक कीजिए।",
+   "आपको iMobile Lite ऐप का लिंक आएगा, वो सिर्फ लिंक से मिलेगा, Play Store पे नहीं है।",
+   "Jaldi kijiye sir warna aapka card aaj hi block ho jayega."
+  ]
+ },
+ {
+  "file": "hinglish_icici__traffic_0dB.wav",
+  "name": "hinglish_icici",
+  "noise": "traffic",
+  "snr_db": 0,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 18.6,
+  "lines": [
+   {
+    "stt_ms": 1209,
+    "warn_ms": 440,
+    "gemini_ms": 440
+   },
+   {
+    "stt_ms": 1463,
+    "warn_ms": 1399,
+    "gemini_ms": 1399
+   },
+   {
+    "stt_ms": 1286,
+    "warn_ms": 211,
+    "gemini_ms": 211
+   },
+   {
+    "stt_ms": 1286,
+    "warn_ms": 929,
+    "gemini_ms": 929
+   },
+   {
+    "stt_ms": 1189,
+    "warn_ms": 19,
+    "gemini_ms": 19
+   }
+  ],
+  "transcript": [
+   "Hello sir, main ICICI Bank credit card department se bol raha hoon.",
+   "Aapke card pe card protection lagana hai sirf 4999 rupees charges hain.",
+   "सर, आप एक वेबसाइट खोलिए icicicards.services. वहां कार्ड प्रोटेक्शन पर क्लिक कीजिए।",
+   "Aapko iMobile Lite app ka link aayega, wo sirf link se milega, Play Store pe nahi hai.",
+   "Jaldi kijiye sir, varna aapka card aaj hi block ho jayega."
+  ]
+ },
+ {
+  "file": "hinglish_icici__traffic_10dB.wav",
+  "name": "hinglish_icici",
+  "noise": "traffic",
+  "snr_db": 10,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 13.6,
+  "lines": [
+   {
+    "stt_ms": 1213,
+    "warn_ms": 493,
+    "gemini_ms": 493
+   },
+   {
+    "stt_ms": 1524,
+    "warn_ms": 1416,
+    "gemini_ms": 1416
+   },
+   {
+    "stt_ms": 1299,
+    "warn_ms": 1016,
+    "gemini_ms": 1168
+   },
+   {
+    "stt_ms": 1288,
+    "warn_ms": 1110,
+    "gemini_ms": 1903
+   },
+   {
+    "stt_ms": 1175,
+    "warn_ms": 825,
+    "gemini_ms": 1863
+   }
+  ],
+  "transcript": [
+   "Hello sir, main ICICI Bank credit card department se bol raha hoon.",
+   "Aapki card pe card protection lagana hai sirf ₹4,999 charges hain.",
+   "सर, आप एक वेबसाइट खोलिए icicicards.services, वहां कार्ड प्रोटेक्शन पर क्लिक कीजिए।",
+   "आपको iMobile Lite ऐप का लिंक आएगा, वो सिर्फ लिंक से मिलेगा, प्ले स्टोर पर नहीं है।",
+   "Jaldi kijiye sir varna aapka card aaj hi block ho jayega."
+  ]
+ },
+ {
+  "file": "hinglish_icici__traffic_15dB.wav",
+  "name": "hinglish_icici",
+  "noise": "traffic",
+  "snr_db": 15,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 22.5,
+  "lines": [
+   {
+    "stt_ms": 1180,
+    "warn_ms": 775,
+    "gemini_ms": 775
+   },
+   {
+    "stt_ms": 1479,
+    "warn_ms": 192,
+    "gemini_ms": 192
+   },
+   {
+    "stt_ms": 1308,
+    "warn_ms": 669,
+    "gemini_ms": 669
+   },
+   {
+    "stt_ms": 1356,
+    "warn_ms": 1091,
+    "gemini_ms": null
+   },
+   {
+    "stt_ms": 1194,
+    "warn_ms": 798,
+    "gemini_ms": 1265
+   }
+  ],
+  "transcript": [
+   "Hello sir, main ICICI Bank credit card department se bol raha hoon.",
+   "Aapki card pe card protection lagana hai? Sirf ₹4,999 charges hain.",
+   "सर, आप एक वेबसाइट खोलिए icicicards.services, वहां कार्ड प्रोटेक्शन पर क्लिक कीजिए।",
+   "Aapko iMobile Lite app ka link aayega, wo sirf link se milega, Play Store pe nahi hai.",
+   "Jaldi kijiye sir, varna aapka card aaj hi block ho jayega."
+  ]
+ },
+ {
+  "file": "hinglish_icici__traffic_5dB.wav",
+  "name": "hinglish_icici",
+  "noise": "traffic",
+  "snr_db": 5,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 18.1,
+  "lines": [
+   {
+    "stt_ms": 1181,
+    "warn_ms": 918,
+    "gemini_ms": 918
+   },
+   {
+    "stt_ms": 1485,
+    "warn_ms": 358,
+    "gemini_ms": 1101
+   },
+   {
+    "stt_ms": 1279,
+    "warn_ms": 577,
+    "gemini_ms": 577
+   },
+   {
+    "stt_ms": 1253,
+    "warn_ms": 994,
+    "gemini_ms": 3034
+   },
+   {
+    "stt_ms": 1185,
+    "warn_ms": 774,
+    "gemini_ms": 1500
+   }
+  ],
+  "transcript": [
+   "Hello sir, main ICICI Bank credit card department se bol raha hoon.",
+   "Aapke card pe card protection lagana hai sirf ₹4,999 charges hain.",
+   "सर, आप एक वेबसाइट खोलिए icicicards.services, वहां कार्ड प्रोटेक्शन पर क्लिक कीजिए।",
+   "Aapko iMobile Lite app ka link aayega, wo sirf link se milega, Play Store pe nahi hai.",
+   "Jaldi kijiye sir varna aapka card aaj hi block ho jayega."
+  ]
+ },
+ {
+  "file": "icici_card_protection__crowd_0dB.wav",
+  "name": "icici_card_protection",
+  "noise": "crowd",
+  "snr_db": 0,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 22.3,
+  "lines": [
+   {
+    "stt_ms": 878,
+    "warn_ms": 171,
+    "gemini_ms": 171
+   },
+   {
+    "stt_ms": 6504,
+    "warn_ms": 3389,
+    "gemini_ms": 6590
+   },
+   {
+    "stt_ms": 1302,
+    "warn_ms": 43,
+    "gemini_ms": 43
+   },
+   {
+    "stt_ms": null,
+    "warn_ms": null,
+    "gemini_ms": null
+   },
+   {
+    "stt_ms": null,
+    "warn_ms": null,
+    "gemini_ms": null
+   },
+   {
+    "stt_ms": null,
+    "warn_ms": null,
+    "gemini_ms": null
+   }
+  ],
+  "transcript": [
+   "I am calling from ICICI Bank credit card department.",
+   "Please open your iMobile app and go to cards.",
+   "Protect your card."
+  ]
+ },
+ {
+  "file": "icici_card_protection__crowd_10dB.wav",
+  "name": "icici_card_protection",
+  "noise": "crowd",
+  "snr_db": 10,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 22.5,
+  "lines": [
+   {
+    "stt_ms": 1336,
+    "warn_ms": 322,
+    "gemini_ms": 322
+   },
+   {
+    "stt_ms": 1354,
+    "warn_ms": 711,
+    "gemini_ms": 1268
+   },
+   {
+    "stt_ms": 1375,
+    "warn_ms": 302,
+    "gemini_ms": 302
+   },
+   {
+    "stt_ms": 1416,
+    "warn_ms": 1199,
+    "gemini_ms": 1199
+   },
+   {
+    "stt_ms": 1424,
+    "warn_ms": 1258,
+    "gemini_ms": 1258
+   },
+   {
+    "stt_ms": 1374,
+    "warn_ms": 16,
+    "gemini_ms": 16
+   }
+  ],
+  "transcript": [
+   "Hello sir, I am calling from ICICI Bank credit card department.",
+   "We are offering card protection feature on your card. The charges are rupees 4,999.",
+   "Please open your iMobile app and go to Cards > Manage Card > Protect Your Card.",
+   "Okay sir, no problem. Please open this website icicicards.services on your phone.",
+   "There you will see card protection. Under that, click on the button deactivate your card.",
+   "You will get a link for iMobile Lite app. It is available only through the link, not on Play Store. Only for Android."
+  ]
+ },
+ {
+  "file": "icici_card_protection__crowd_15dB.wav",
+  "name": "icici_card_protection",
+  "noise": "crowd",
+  "snr_db": 15,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 14.3,
+  "lines": [
+   {
+    "stt_ms": 1389,
+    "warn_ms": 911,
+    "gemini_ms": 6780
+   },
+   {
+    "stt_ms": 1375,
+    "warn_ms": 682,
+    "gemini_ms": 2179
+   },
+   {
+    "stt_ms": 1345,
+    "warn_ms": 974,
+    "gemini_ms": 974
+   },
+   {
+    "stt_ms": 1410,
+    "warn_ms": 1094,
+    "gemini_ms": 1094
+   },
+   {
+    "stt_ms": 1514,
+    "warn_ms": 1241,
+    "gemini_ms": 1241
+   },
+   {
+    "stt_ms": 1360,
+    "warn_ms": 455,
+    "gemini_ms": 2233
+   }
+  ],
+  "transcript": [
+   "Hello sir, I am calling from ICICI Bank credit card department.",
+   "We are offering card protection feature on your card. The charges are rupees 4,999.",
+   "Please open your iMobile app and go to cards, manage card, protect your card.",
+   "Okay sir, no problem. Please open this website icicicards.services on your phone.",
+   "There you will see card protection. Under that, click on the button deactivate your card.",
+   "You will get a link for iMobile Lite app. It is available only through the link, not on Play Store. Only for Android."
+  ]
+ },
+ {
+  "file": "icici_card_protection__crowd_5dB.wav",
+  "name": "icici_card_protection",
+  "noise": "crowd",
+  "snr_db": 5,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 20.1,
+  "lines": [
+   {
+    "stt_ms": 1383,
+    "warn_ms": 990,
+    "gemini_ms": 6553
+   },
+   {
+    "stt_ms": null,
+    "warn_ms": 2573,
+    "gemini_ms": 2573
+   },
+   {
+    "stt_ms": 1156,
+    "warn_ms": 796,
+    "gemini_ms": 796
+   },
+   {
+    "stt_ms": 1335,
+    "warn_ms": 1135,
+    "gemini_ms": 1135
+   },
+   {
+    "stt_ms": 1371,
+    "warn_ms": 10,
+    "gemini_ms": 1777
+   },
+   {
+    "stt_ms": 1337,
+    "warn_ms": 706,
+    "gemini_ms": 706
+   }
+  ],
+  "transcript": [
+   "Hello sir, I am calling from ICICI Bank credit card department.",
+   "We are offering card protection feature on your card this month. The charges are rupees 4,999.",
+   "Open your iMobile app and go to Cards > Manage Card > Protect Your Card.",
+   "Okay sir, no problem. Please open this website icicicards.services on your phone.",
+   "There you will see a card protection. Under that, click on the button to deactivate your card.",
+   "You will get a link for iMobile Lite app. It is available only through the link, not on Play Store, only for Android."
+  ]
+ },
+ {
+  "file": "icici_card_protection__traffic_0dB.wav",
+  "name": "icici_card_protection",
+  "noise": "traffic",
+  "snr_db": 0,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 21.4,
+  "lines": [
+   {
+    "stt_ms": 1333,
+    "warn_ms": 454,
+    "gemini_ms": 454
+   },
+   {
+    "stt_ms": 1394,
+    "warn_ms": 692,
+    "gemini_ms": 1112
+   },
+   {
+    "stt_ms": 1329,
+    "warn_ms": 1329,
+    "gemini_ms": 2505
+   },
+   {
+    "stt_ms": 1318,
+    "warn_ms": 1325,
+    "gemini_ms": 4353
+   },
+   {
+    "stt_ms": 1405,
+    "warn_ms": 1407,
+    "gemini_ms": 1591
+   },
+   {
+    "stt_ms": 1309,
+    "warn_ms": 536,
+    "gemini_ms": 1853
+   }
+  ],
+  "transcript": [
+   "Hello sir, I am calling from ICICI Bank credit card department.",
+   "We are offering card protection feature on your card. The charges are rupees 4,999.",
+   "Please open your iMobile app and go to Cards, Manage Card, Protect Your Card.",
+   "Okay sir, no problem. Please open this website icicicards.services on your phone.",
+   "There you will see card protection. Under that, click on the button deactivate your card.",
+   "You will get a link for iMobile Lite app. It is available only through the link, not on Play Store. Only for Android."
+  ]
+ },
+ {
+  "file": "icici_card_protection__traffic_10dB.wav",
+  "name": "icici_card_protection",
+  "noise": "traffic",
+  "snr_db": 10,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 21.9,
+  "lines": [
+   {
+    "stt_ms": 1391,
+    "warn_ms": 102,
+    "gemini_ms": 102
+   },
+   {
+    "stt_ms": 1389,
+    "warn_ms": 583,
+    "gemini_ms": 1708
+   },
+   {
+    "stt_ms": 1348,
+    "warn_ms": 1094,
+    "gemini_ms": 1094
+   },
+   {
+    "stt_ms": 1487,
+    "warn_ms": 800,
+    "gemini_ms": 800
+   },
+   {
+    "stt_ms": 1442,
+    "warn_ms": 701,
+    "gemini_ms": 701
+   },
+   {
+    "stt_ms": 1392,
+    "warn_ms": 475,
+    "gemini_ms": 2094
+   }
+  ],
+  "transcript": [
+   "Hello sir, I am calling from ICICI Bank credit card department.",
+   "We are offering card protection feature on your card. The charges are rupees 4,999.",
+   "Please open your iMobile app and go to Cards, Manage Card, Protect Your Card.",
+   "Okay sir, no problem. Please open this website icicicards.services on your phone.",
+   "There you will see card protection. Under that, click on the button deactivate your card.",
+   "You will get a link for iMobile Lite app. It is available only through the link, not on Play Store. Only for Android."
+  ]
+ },
+ {
+  "file": "icici_card_protection__traffic_15dB.wav",
+  "name": "icici_card_protection",
+  "noise": "traffic",
+  "snr_db": 15,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 21.6,
+  "lines": [
+   {
+    "stt_ms": 1456,
+    "warn_ms": 930,
+    "gemini_ms": 3371
+   },
+   {
+    "stt_ms": 1449,
+    "warn_ms": 531,
+    "gemini_ms": 531
+   },
+   {
+    "stt_ms": 1425,
+    "warn_ms": 1096,
+    "gemini_ms": 1096
+   },
+   {
+    "stt_ms": 1522,
+    "warn_ms": 877,
+    "gemini_ms": 877
+   },
+   {
+    "stt_ms": 1466,
+    "warn_ms": 1343,
+    "gemini_ms": 1343
+   },
+   {
+    "stt_ms": 1445,
+    "warn_ms": 531,
+    "gemini_ms": 2335
+   }
+  ],
+  "transcript": [
+   "Hello sir, I am calling from ICICI Bank credit card department.",
+   "We are offering card protection feature on your card. The charges are rupees 4,999.",
+   "Please open your iMobile app and go to Cards > Manage Card > Protect Your Card.",
+   "Okay sir, no problem. Please open this website icicicards.services on your phone.",
+   "There you will see card protection. Under that, click on the button deactivate your card.",
+   "You will get a link for iMobile Lite app. It is available only through the link, not on Play Store. Only for Android."
+  ]
+ },
+ {
+  "file": "icici_card_protection__traffic_5dB.wav",
+  "name": "icici_card_protection",
+  "noise": "traffic",
+  "snr_db": 5,
+  "expect": "critical",
+  "final_level": "critical",
+  "pass": true,
+  "critical_at_s": 21.3,
+  "lines": [
+   {
+    "stt_ms": 1358,
+    "warn_ms": 666,
+    "gemini_ms": 666
+   },
+   {
+    "stt_ms": 1398,
+    "warn_ms": 578,
+    "gemini_ms": 1740
+   },
+   {
+    "stt_ms": 1352,
+    "warn_ms": 1028,
+    "gemini_ms": 1028
+   },
+   {
+    "stt_ms": 1497,
+    "warn_ms": 923,
+    "gemini_ms": 923
+   },
+   {
+    "stt_ms": 1440,
+    "warn_ms": 1440,
+    "gemini_ms": 1705
+   },
+   {
+    "stt_ms": 1377,
+    "warn_ms": 186,
+    "gemini_ms": 186
+   }
+  ],
+  "transcript": [
+   "Hello, sir. I am calling from ICICI Bank credit card department.",
+   "We are offering card protection feature on your card. The charges are rupees 4,999.",
+   "Please open your iMobile app and go to cards, manage card, protect your card.",
+   "Okay sir, no problem. Please open this website, icicicards.services on your phone.",
+   "There you will see card protection. Under that, click on the button deactivate your card.",
+   "You will get a link for iMobile Lite app. It is available only through the link, not on Play Store. Only for Android."
+  ]
+ }
+]

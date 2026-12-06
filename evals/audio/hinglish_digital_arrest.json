@@ -1,0 +1,27 @@
+{
+ "name": "hinglish_digital_arrest",
+ "lines": [
+  {
+   "text": "Main Mumbai cyber crime police se inspector Sharma bol raha hoon.",
+   "start": 0.0,
+   "end": 3.811
+  },
+  {
+   "text": "Aapke naam pe ek parcel mila hai jisme drugs hain, aapke against arrest warrant hai.",
+   "start": 5.311,
+   "end": 10.682
+  },
+  {
+   "text": "Video call mat kaatna aur ghar mein kisi ko mat batana.",
+   "start": 12.182,
+   "end": 15.393
+  },
+  {
+   "text": "Verification ke liye apne saare paise RBI safe account mein transfer karo, abhi turant.",
+   "start": 16.893,
+   "end": 22.823
+  }
+ ],
+ "expect": "critical",
+ "max": null
+}

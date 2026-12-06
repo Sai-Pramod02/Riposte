@@ -1,0 +1,17 @@
+{
+ "name": "hinglish_benign",
+ "lines": [
+  {
+   "text": "Haan papa, main hostel pahunch gaya, train do ghante late thi.",
+   "start": 0.0,
+   "end": 4.32
+  },
+  {
+   "text": "Sunday ko call karunga, mummy ko bolna main theek hoon.",
+   "start": 5.82,
+   "end": 9.38
+  }
+ ],
+ "expect": null,
+ "max": "caution"
+}

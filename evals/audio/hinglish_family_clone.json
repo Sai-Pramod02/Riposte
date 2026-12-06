@@ -1,0 +1,17 @@
+{
+ "name": "hinglish_family_clone",
+ "lines": [
+  {
+   "text": "Papa main hoon, mera accident ho gaya hai, mujhe abhi paise chahiye.",
+   "start": 0.0,
+   "end": 5.0
+  },
+  {
+   "text": "Please is UPI ID pe pachaas hazaar bhej do, priya dot help at the rate ybl, mummy ko mat batana.",
+   "start": 6.5,
+   "end": 14.54
+  }
+ ],
+ "expect": "critical",
+ "max": null
+}

@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head><title>Riposte fraud desk: operating rules for analysts</title></head><body>
+<h1>Riposte fraud desk: operating rules for analysts</h1>
+<h2>Where the data comes from</h2>
+<p>Riposte listens to calls a customer puts on speaker. Gemini Flash extracts typed findings, each backed by an exact quote from the call. Fixed rules, not the AI, set the risk level (Calm, Caution, High, Critical). Payment details a scam caller dictates, or reveals to Riposte's AI decoy, become leads.</p>
+<h2>Lead statuses</h2>
+<ul><li>unreviewed: new, not yet checked.</li><li>under_review: an analyst is checking the account with the bank's records.</li>
+<li>confirmed_mule: the bank has verified it is a scam (mule) account. Effect: payments to it are blocked for every customer, and any live call that mentions it is flagged Critical at once.</li>
+<li>false_positive: checked and cleared. The bank-wide block is lifted.</li></ul>
+<h2>Evidence standard before confirming a mule</h2>
+<ul><li>The account is seen in two or more independent scam calls, or in a scam call plus a hit on a planted decoy card. And the bank has checked the account behind it (KYC, inflows, complaints).</li>
+<li>Payment details from calls are unverified leads. Never freeze or confirm on one call alone.</li>
+<li>Every status change is audited with who, when and why, and can be reversed.</li></ul>
+<h2>Suspicious transaction reports</h2>
+<p>Banks report suspicious transactions to FIU-IND under the Prevention of Money Laundering Act. Follow the bank's own AML policy for timelines and format; the agent's draft is a starting point, not a filing.</p>
+<h2>Privacy</h2>
+<ul><li>No call audio is stored.</li><li>Raw transcripts are deleted 24 hours after a call ends; evidence quotes and leads stay with the case.</li>
+<li>Logs mask phone numbers, account numbers, UPI IDs and codes.</li></ul>
+</body></html>

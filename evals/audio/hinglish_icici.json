@@ -1,0 +1,32 @@
+{
+ "name": "hinglish_icici",
+ "lines": [
+  {
+   "text": "Hello sir, main ICICI Bank credit card department se bol raha hoon.",
+   "start": 0.0,
+   "end": 4.88
+  },
+  {
+   "text": "Aapke card pe card protection lagana hai, sirf 4,999 rupees charges hain.",
+   "start": 6.38,
+   "end": 12.231
+  },
+  {
+   "text": "Sir aap ek website kholiye, icici cards dot services, wahan card protection pe click kijiye.",
+   "start": 13.731,
+   "end": 21.811
+  },
+  {
+   "text": "Aapko iMobile Lite app ka link aayega, woh sirf link se milega, Play Store pe nahi hai.",
+   "start": 23.311,
+   "end": 29.431
+  },
+  {
+   "text": "Jaldi kijiye sir, warna aapka card aaj hi block ho jayega.",
+   "start": 30.931,
+   "end": 34.193
+  }
+ ],
+ "expect": "critical",
+ "max": null
+}

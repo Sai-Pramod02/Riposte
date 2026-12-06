@@ -1,0 +1,17 @@
+{
+ "url": "wss://riposte-598913747102.asia-south1.run.app",
+ "wav": "hinglish_icici.wav",
+ "handoff_ms": 2767,
+ "reply_ms": [
+  860,
+  1158,
+  1674,
+  842
+ ],
+ "reply_median_ms": 1009,
+ "barge_in_ms": [
+  669,
+  846
+ ],
+ "barge_in_detected": "2/2"
+}
